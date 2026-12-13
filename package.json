@@ -45,11 +45,11 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@google/genai": "^3.8.0",
+    "@google/genai": "^3.9.0",
     "dotenv": "^18.0.10",
     "express": "^4.22.3",
-    "express-rate-limit": "^8.7.5",
-    "firebase": "^13.4.0",
+    "express-rate-limit": "^8.7.6",
+    "firebase": "^13.5.0",
     "html2canvas-pro": "^2.6.6",
     "jspdf": "^4.2.1",
     "jsqr": "^1.4.0",
@@ -65,11 +65,11 @@
     "recharts": "^3.11.1"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261123.1",
+    "@cloudflare/workers-types": "^5.20261209.1",
     "@firebase/eslint-plugin-security-rules": "^0.0.2",
     "@tailwindcss/vite": "^4.3.5",
     "@types/express": "^4.17.21",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/qrcode": "^1.5.6",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
